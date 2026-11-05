@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-**Teaching Assistant**
+**Teaching**
 - CMSC 630 (Fall 2026) Image Analysis
 
 **Mentoring**
