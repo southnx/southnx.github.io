@@ -9,6 +9,8 @@ Full publications can be found through my [Google Scholar profile.](https://scho
 
 ($$*$$ Equal contribution; $$\dagger$$ Corresponding author) 
 
+- Elita Lobo, Xu Chen, Jingjing Meng, Nan Xi, Yang Jiao, Yan Gao, Chirag Agarwal, Yair Zick. *“STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks”*. in The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027
+
 - Xirui Teng, Nan Xi $$^ \dagger$$,  Junsong Yuan. *“Latent Visual Diffusion Reasoning with Monte Carlo Tree Search”*. in European Conference on Computer Vision (ECCV), 2026 [[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3268.pdf) [[code]](https://github.com/XiruiTeng/LVDR_Official)
 
 - Guoyizhe Wei, Yang Jiao, Nan Xi, Zhishen Huang, Jingjing Meng, Rama Chellappa, Yan Gao, *"Pix2Key: Controllable Open-Vocabulary Retrieval with Semantic Decomposition and Self-Supervised Visual Dictionary Learning"*, in Forty-third International Conference on Machine Learning (ICML), 2026 [[paper]](https://openreview.net/pdf?id=xFX7jtHi8H) 
