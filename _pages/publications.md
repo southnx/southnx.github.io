@@ -9,7 +9,7 @@ Full publications can be found through my [Google Scholar profile.](https://scho
 
 ($$*$$ Equal contribution; $$\dagger$$ Corresponding author) 
 
-- Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, **Nan Xi**^ \dagger$$, *"Structured Kinematic Routing for Unified Action Difference Reasoning."* in The Fifteenth International Conference on Learning Representations (ICLR), 2027
+- Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, **Nan Xi** $$^ \dagger$$, *"Structured Kinematic Routing for Unified Action Difference Reasoning."* in The Fifteenth International Conference on Learning Representations (ICLR), 2027
 
 - Elita Lobo, Xu Chen, Jingjing Meng, **Nan Xi**, Yang Jiao, Yan Gao, Chirag Agarwal, Yair Zick. *“STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks”*. in The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027
 
