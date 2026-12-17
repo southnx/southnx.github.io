@@ -21,6 +21,7 @@ I obtained Ph.D. in Computer Science and Engineering at University at Buffalo (U
 
 ## News
 
+- December 2026: One paper is accepted to ICLR 2027. 
 - November 2026: One paper is accepted to AAAI 2027.
 - June 2026: One paper is accepted to ECCV 2026. 
 - April 2026: One paper is accepted to ICML 2026. 
