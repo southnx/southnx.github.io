@@ -9,9 +9,9 @@ Full publications can be found through my [Google Scholar profile.](https://scho
 
 ($$*$$ Equal contribution; $$\dagger$$ Corresponding author) 
 
-- Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, **Nan Xi** $$^ \dagger$$, *"Structured Kinematic Routing for Unified Action Difference Reasoning."* in The Fifteenth International Conference on Learning Representations (ICLR), 2027
+- Xirui Teng, Ziqing Chang, Tianyu Luan, Kang Dang, Hongxing Wang, Jingjing Meng, Junsong Yuan, **Nan Xi** $$^ \dagger$$, *"Structured Kinematic Routing for Unified Action Difference Reasoning."* in The Fifteenth International Conference on Learning Representations (ICLR), 2027 [[paper]](https://arxiv.org/pdf/2612.38162) [[code]](https://github.com/XiruiTeng/SKR_ICLR2027)
 
-- Elita Lobo, Xu Chen, Jingjing Meng, **Nan Xi**, Yang Jiao, Yan Gao, Chirag Agarwal, Yair Zick. *“STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks”*. in The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027
+- Elita Lobo, Xu Chen, Jingjing Meng, **Nan Xi**, Yang Jiao, Yan Gao, Chirag Agarwal, Yair Zick. *“STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks”*. in The Forty-First AAAI Conference on Artificial Intelligence (AAAI), 2027 [[paper]](https://arxiv.org/pdf/2603.05294)
 
 - Xirui Teng, **Nan Xi** $$^ \dagger$$,  Junsong Yuan. *“Latent Visual Diffusion Reasoning with Monte Carlo Tree Search”*. in European Conference on Computer Vision (ECCV), 2026 [[paper]](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3268.pdf) [[code]](https://github.com/XiruiTeng/LVDR_Official)
 
