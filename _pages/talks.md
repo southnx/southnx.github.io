@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Talks"
+title: "Invited Talks"
 permalink: /talks/
 author_profile: authors
 ---
@@ -14,4 +14,4 @@ Intelligence and Data Science at University at Buffalo, 2024
 
 - ***AI in Research & Clinical Practice***, Walter Lawrence, Jr, MD Research Retreat, VCU Health, Richmond, VA, 2026
 
-- ***From AI to Advanced Diagnostics***, The 3rd Summit of Laboratory & Medicine Innovations, 2027
+- ***From AI to Advanced Diagnostics***, The 3rd Summit of Laboratory & Medicine Innovations, Phoenix, AZ, 2027
